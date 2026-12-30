@@ -120,7 +120,7 @@ two-week build sprint.
 | --- | --- | --- |
 | ![Wooden conveyor frame with printed rollers](media/build/01-frame-and-rollers.jpg) | ![Conveyor belt held under weight while epoxy cures](media/build/02-belt-curing-and-alignment.jpg) | ![Sorter during electronics integration](media/build/03-electronics-integration.jpg) |
 
-[See the complete build, wiring, and calibration guide](BUILD.md).
+[How I built, wired, and calibrated it](BUILD.md).
 
 ## Explore the project
 

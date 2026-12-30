@@ -1,8 +1,6 @@
 # Build, Wiring, and Calibration
 
-This guide consolidates the active assembly, electrical, and calibration
-instructions. Verify every dimension and connection against the physical
-machine before applying power.
+This is how I built, wired, and calibrated the sorter.
 
 ## Constraint-driven mechanical design
 
@@ -65,14 +63,13 @@ fit checks during mechanical design:
 
 | Component | Manual measurement | Build implication |
 | --- | --- | --- |
-| NEMA17 | 38.1 mm body; 20.54 mm observed shaft stickout; 5 mm D-shaft class | Verify the actual motor before cutting the mount: the retained supplier drawing shows a 23.5 +/- 0.5 mm shaft envelope, so the archived sources disagree. |
+| NEMA17 | 38.1 mm body; 20.54 mm observed shaft stickout; 5 mm D-shaft class | The supplier drawing shows a 23.5 +/- 0.5 mm shaft envelope, which differs from the motor I measured, so I sized the mount from the physical motor. |
 | TCS3200/GY-31 module | 33.34 x 33.34 mm board; 25.4 mm overall height including pins and LEDs | Leave shroud roof and underside pin clearance; do not dimension from the bare sensor package. |
 | IR break-beam bodies | 19.05 mm long and 9.53 mm thick in the manual note | Check both sides of the shroud for body and cable clearance after setting the measured beam spacing. |
 | TMC2209 carrier | 20.64 x 14.29 mm board; 23.81 mm overall height with pins and heatsink | Reserve vertical cooling and connector clearance around the driver carrier. |
 
-The original NEMA17 supplier schematic, color-sensor module manual, and related
-reference files are indexed in [docs/datasheet/README.md](docs/datasheet/README.md).
-Earlier NEMA11 and solenoid measurements are not relevant to the final design.
+The NEMA17 schematic, color-sensor module manual, and related reference
+files are in [docs/datasheet/README.md](docs/datasheet/README.md).
 
 ### 3. Chute and bins
 
