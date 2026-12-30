@@ -144,11 +144,6 @@ The main firmware is organized by responsibility:
 - [`test_harness.cpp`](firmware/tsa_sorter/test_harness.cpp) — serial commands
   for calibration and component testing
 
-## Project role
-
-This was a team TSA project. I am Joe Roche, and I physically built the sorter
-while working across its mechanical/CAD, electrical, firmware, calibration, and
-integration work.
 
 ## License
 
